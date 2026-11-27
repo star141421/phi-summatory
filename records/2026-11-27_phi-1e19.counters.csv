@@ -1,0 +1,2 @@
+N,k,U,D,segl,block,cal,threads,I,J0,h_visits,h_updates,segments,segments_b,span_a,span_b,pref_elems,x_iters,j_iters,em_queries,stream_elems,stream_blocks,big_events,big_scan,task_events,task_scan,es_terms,es_rwalk,es_ck,es_rank,es_split,t_build_hsum,t_esmall,t_prep,t_bases,t_passA_cpu,t_passB_cpu,t_passes_wall,t_total
+10000000000000000000,6,386798821696,25853232,4325376,16384,0,8,4877415,3162277660,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.725,1656.379,0.000,3.178,5622.243,3934.310,1238.869,2895.974

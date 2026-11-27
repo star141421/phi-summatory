@@ -1,0 +1,12 @@
+# build artifacts
+phi
+phi.exe
+*.exe
+*.o
+*.obj
+
+# editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

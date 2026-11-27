@@ -1,0 +1,5 @@
+[prof] build+hsum     0.72 s
+[prof] esmall      1656.38 s
+[prof] prep           0.00 s
+[prof] passes      1238.87 s
+U=386798821696 D=25853232 Uj=386798819319 |I|=4877415 J0=3162277660 seg=4325376 block=16384 q=0 esfix=0
