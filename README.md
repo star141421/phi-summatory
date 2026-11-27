@@ -83,8 +83,8 @@ records/             raw outputs of the N = 1e19 run
 * `test/test_phi.cpp` of the parent project: 3752 correctness tests (brute force
   for $N\le 5\cdot10^6$, wheel unit tests for $k=4,6,7,8,10$, two independent
   E_small implementations, block-size variants, high-part recovery simulations).
-* $N = 10^{12}$–$10^{18}$ agree with OEIS A064018, with two independent
-  implementations of the same formula, and with Brown's Algorithm 13 port
+* For $N$ from $10^{12}$ to $10^{18}$ the values agree with OEIS A064018, with two
+  independent implementations of the same formula, and with Brown's Algorithm 13 port
   (e.g. $\Phi(10^{18})=303963550927013314319686824781290348$).
 * $N = 10^{19}$ agrees bit-for-bit with the value published in arXiv:2506.07386.
 * All arithmetic is exact: the computation is carried out modulo $2^{128}$ and the

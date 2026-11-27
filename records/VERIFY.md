@@ -19,7 +19,7 @@ Value computed by this program (`records/2026-11-27_phi-1e19.result.txt`):
 Supporting checks:
 
 1. The run used exact arithmetic modulo $2^{128}$ throughout; the recovered high part
-   is $q=0$ (consistent with $\Phi(10^{19})\approx3.04\times10^{37}<2^{128}$), so the
+   is $q=0$ (consistent with $\Phi(10^{19})\approx3.04\times10^{37}\lt 2^{128}$), so the
    printed value is the exact integer, not an approximation.
 2. The AVX2 kernels are exact by construction: every floating-point quotient is verified
    by integer products and a boundary case is recomputed in scalar integer arithmetic.
